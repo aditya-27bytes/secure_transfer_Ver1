@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+keys/private_key.pem
+received_files/
+*.pyc
+*.log
